@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm HorlardsPCB
 
-<!--
-**HorlardsPCB/HorlardsPCB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### PCB Design | Redesign | Routing | Optimization
 
-Here are some ideas to get you started:
+I help hardware developers and electronics teams overcome PCB design challenges and prepare reliable board layouts for manufacturing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Problems I Help Solve
+
+- PCB Design Rule Check (DRC) errors
+- Routing and signal integrity challenges
+- Poor component placement
+- PCB redesign and layout optimization
+- High-speed and differential pair routing
+- EMI/EMC and grounding challenges
+- Manufacturing file preparation
+
+### 🛠️ Tools & Technologies
+
+- KiCad
+- EasyEDA
+- PCB Layout & Routing
+- Multilayer PCB Design
+- Gerber, BOM & Pick-and-Place
+
+### 🤝 Let's Connect
+
+Working on an electronics project or experiencing PCB design challenges?
+
+I'm interested in connecting with hardware developers, engineers and electronics innovators.
+
+**HorlardsPCB | Hardware Development & PCB Solutions**
